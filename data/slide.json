@@ -4,6 +4,12 @@
     "image": "img/slide/slide01.png"
   },
   {
-    "image": "img/slide/slide02.png"
+    "image": "img/slide/slide02.png",
+    "class": "swiper-slide--group-photo"
+  },
+  {
+    "image": "img/slide/slide03.png",
+    "alt": "ZeroGen Lab members at their November home party",
+    "class": "swiper-slide--team-photo"
   }
 ]

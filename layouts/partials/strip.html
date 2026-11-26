@@ -26,12 +26,9 @@
             </div>
 
             <div class="min-w-0">
-              <div class="text-lg md:text-xl leading-7 text-black/80 line-clamp-2">
+              <div class="text-lg md:text-xl leading-7 text-black/80{{ if not .Content }} line-clamp-2{{ end }}">
                 {{ .Title }}
               </div>
-              {{ with .Params.summary }}
-              <div class="text-xs text-black/50 mt-1 line-clamp-1">{{ . }}</div>
-              {{ end }}
             </div>
           </div>
           {{ end }}

@@ -159,6 +159,7 @@
 /*  Slide sizing */
 .swiper-container {
   position: relative;
+  height: clamp(150px, 35.5vw, 720px);
   overflow: hidden;            
 } 
 
@@ -174,6 +175,19 @@
   height: 100%;
   object-fit: cover;
   display: block;
+}
+
+.swiper-slide--group-photo {
+  overflow: hidden;
+}
+
+.swiper-slide--group-photo img {
+  transform: scale(1.16);
+  transform-origin: left center;
+}
+
+.swiper-slide--team-photo img {
+  object-position: center 83%;
 }
 
 /* Slide 顶部渐变过渡到导航 */
@@ -192,6 +206,10 @@
   );
   z-index: 2;
   pointer-events: none;
+}
+
+.swiper-container:has(.swiper-slide--team-photo.swiper-slide-active)::before {
+  opacity: 0;
 }
 
 /* Slide 文本居中 */

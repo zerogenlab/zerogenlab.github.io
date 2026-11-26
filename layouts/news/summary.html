@@ -13,9 +13,13 @@
       {{ .Title }}
     </div>
 
+    {{ $description := .Content }}
     {{ with .Params.summaryDescription }}
+      {{ $description = . | markdownify }}
+    {{ end }}
+    {{ with $description }}
       <div class="mt-3 text-sm md:text-base leading-relaxed text-black/55">
-        {{ . | markdownify }}
+        {{ . }}
       </div>
     {{ end }}
 
