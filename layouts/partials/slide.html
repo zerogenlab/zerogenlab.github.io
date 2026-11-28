@@ -1,10 +1,10 @@
 <div class="swiper-container">
   <div class="swiper-wrapper">
 
-    {{ range .Site.Data.slide }}
-      <div class="swiper-slide{{ with .class }} {{ . }}{{ end }}">
-        <img src="{{ printf "/%s" .image | relURL }}" alt="{{ .alt | default .title }}" class="w-full h-full object-cover">
-        {{ with .title }}
+    {{ range $index, $slide := .Site.Data.slide }}
+      <div class="swiper-slide{{ with $slide.class }} {{ . }}{{ end }}">
+        <img src="{{ printf "/%s" $slide.image | relURL }}" alt="{{ $slide.alt | default $slide.title }}" class="w-full h-full object-cover" {{ if eq $index 0 }}fetchpriority="high"{{ else }}loading="lazy" fetchpriority="low"{{ end }}>
+        {{ with $slide.title }}
           <div class="s-fade-txt">
             <h1 class="text-4xl text-white">{{ . }}</h1>
           </div>

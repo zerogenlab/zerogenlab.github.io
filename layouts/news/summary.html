@@ -37,7 +37,7 @@
           {{ end }}
         </div>
       {{ else }}
-        <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 {{ if $.Params.summaryImagesCompact }}news-summary-images--compact{{ else }}gap-3{{ end }}">
           {{ range $images }}
             <img
               src="{{ . | relURL }}"

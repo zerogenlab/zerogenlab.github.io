@@ -1,15 +1,20 @@
 [
   {
     "title": "Exploring GenAI with a from-zero mindset.",
-    "image": "img/slide/slide01.png"
+    "image": "img/slide/slide01.webp"
   },
   {
-    "image": "img/slide/slide02.png",
+    "image": "img/slide/slide02.webp",
     "class": "swiper-slide--group-photo"
   },
   {
-    "image": "img/slide/slide03.png",
+    "image": "img/slide/slide03.webp",
     "alt": "ZeroGen Lab members at their November home party",
     "class": "swiper-slide--team-photo"
+  },
+  {
+    "image": "img/slide/slide04.webp",
+    "alt": "ZeroGen Lab members at Happy Valley",
+    "class": "swiper-slide--team-photo swiper-slide--happy-valley"
   }
 ]

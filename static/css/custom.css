@@ -190,6 +190,10 @@
   object-position: center 83%;
 }
 
+.swiper-slide--happy-valley img {
+  object-position: center 66%;
+}
+
 /* Slide 顶部渐变过渡到导航 */
 .swiper-container::before {
   content: "";
@@ -444,6 +448,21 @@ body.home footer {
 
 .about-content li {
   margin-bottom: 0.6rem;
+}
+
+.news-summary-images--compact {
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .news-summary-images--compact {
+    /* Keep the portrait slightly taller while preserving both aspect ratios. */
+    grid-template-columns: minmax(0, 0.75fr) minmax(0, 2.2fr);
+    column-gap: 3rem;
+    align-items: center;
+    max-width: 49.875rem;
+    margin-inline: auto;
+  }
 }
 
 /* 新闻详情页套用about样式*/

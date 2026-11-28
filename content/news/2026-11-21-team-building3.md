@@ -7,5 +7,7 @@ cascade:
     searchExclude: true
 
 summaryImages:
-  - "/img/slide/slide03.png"
+  - "/img/news/homeparty1.jpg"
+  - "/img/news/homeparty2.jpg"
+summaryImagesCompact: true
 ---
